@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Safuvan - Portfolio</title>
+    <meta name="description" content="Mohamed Safuvan - Flutter Developer & Mobile Application Developer. Explore my portfolio, skills, projects, and experience.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="portfolio_v2/assets/my_photo.jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">MS<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="btn-primary-outline">Contact Me</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content" class="fade-in">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name-effect" data-text="Mohamed Safuvan">Mohamed Safuvan</h1>
+                    <h2 class="role">Flutter & Mobile App Developer</h2>
+                    <p class="summary">
+                        Motivated Flutter Developer with hands-on experience building cross-platform mobile applications. Proficient in UI/UX development, REST API integration, Firebase, and state management. Let's build scalable, high-performance, and user-friendly mobile experiences.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-primary">View My Work</a>
+                        <a href="#contact" class="btn-secondary">Let's Talk</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/mohd-safu" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/safuvan7" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="mailto:mohdsafu26@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <!-- <div class="hero-image-wrapper fade-in">
+                    <div class="glass-card image-card">
+                        <img src="assets/my_profile.jpeg" alt="Mohamed Safuvan" class="profile-img">
+                        <div class="floating-badge badge-1">Flutter</div>
+                        <div class="floating-badge badge-2">Dart</div>
+                        <div class="floating-badge badge-3">Firebase</div>
+                    </div>
+                </div> -->
+
+                <div class="hero-graphic">
+                    <div class="blob-container">
+                        <div class="blob blob-1"></div>
+                        <div class="blob blob-2"></div>
+                        <div class="glass-card">
+                            <i class="fas fa-code main-icon"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="container">
+                <div class="section-title text-center fade-in">
+                    <h2>Skills & <span>Expertise</span></h2>
+                    <p>My technical toolkit for building robust mobile applications.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-category glass-panel fade-in">
+                        <i class="fas fa-code icon-primary"></i>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>Dart</span>
+                            <span>Kotlin</span>
+                            <span>Groovy</span>
+                            <span>Java</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category glass-panel fade-in">
+                        <i class="fas fa-mobile-alt icon-primary"></i>
+                        <h3>Mobile Dev</h3>
+                        <div class="skill-tags">
+                            <span>Flutter</span>
+                            <span>Android</span>
+                            <span>Responsive UI</span>
+                            <span>Widget Architecture</span>
+                            <span>Web Design</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category glass-panel fade-in">
+                        <i class="fas fa-database icon-primary"></i>
+                        <h3>Backend & DB</h3>
+                        <div class="skill-tags">
+                            <span>Firebase</span>
+                            <span>REST APIs</span>
+                            <span>SQFlite</span>
+                            <span>Hive</span>
+                            <span>Shared Preferences</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category glass-panel fade-in">
+                        <i class="fas fa-layer-group icon-primary"></i>
+                        <h3>State Mgmt & Tools</h3>
+                        <div class="skill-tags">
+                            <span>Bloc</span>
+                            <span>Riverpod</span>
+                            <span>Provider</span>
+                            <span>Git/GitHub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section-padding">
+            <div class="container">
+                <div class="section-title text-center fade-in">
+                    <h2>Professional <span>Experience</span></h2>
+                    <p>My journey in software development.</p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">Sept 2024 - March 2025</span>
+                            <h3>Android Flutter App Development Intern</h3>
+                            <h4>Luminar Technolab | Calicut, Kerala</h4>
+                            <p>Developed multiple cross-platform Flutter applications focusing on clean UI, responsive layouts, and reusable components.</p>
+                            <ul>
+                                <li>Implemented core features: user authentication, form validation, API integration, and dashboard screens.</li>
+                                <li>Optimized application performance and enhanced UI, resulting in a better user experience and reduced bugs.</li>
+                                <li>Managed backend services with Firebase and local data persistence via SQLite.</li>
+                                <li>Collaborated via Git/GitHub for version control and code reviews.</li>
+                            </ul>
+                            <div class="tech-stack">
+                                <span>Flutter</span>
+                                <span>Firebase</span>
+                                <span>REST APIs</span>
+                                <span>SQLite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="container">
+                <div class="section-title text-center fade-in">
+                    <h2>Featured <span>Projects</span></h2>
+                    <p>Some of my recent work and academic projects.</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card glass-panel fade-in">
+                        <div class="project-content">
+                            <h3>Quit Drugs - Awareness App</h3>
+                            <p class="project-desc">A comprehensive Android application addressing drug abuse awareness in Kerala, targeting issues like unemployment, peer pressure, and substance accessibility.</p>
+                            <ul class="project-features">
+                                <li>Custom backend database architecture for data management.</li>
+                                <li>Secure user authentication (registration/login).</li>
+                                <li>Community support platform connecting users to rehabilitation resources.</li>
+                            </ul>
+                            <div class="tech-stack">
+                                <span>Android Studio</span>
+                                <span>Java/Kotlin</span>
+                                <span>MySQL</span>
+                                <span>XAMPP</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Add more project cards as needed -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-title text-center fade-in">
+                    <h2>My <span>Services</span></h2>
+                    <p>What I can do for you and your business.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card glass-panel fade-in">
+                        <div class="service-icon"><i class="fas fa-mobile-screen"></i></div>
+                        <h3>Mobile App Development</h3>
+                        <p>Building high-performance, cross-platform mobile applications for iOS and Android using Flutter and Dart with clean architectures.</p>
+                    </div>
+                    
+                    <div class="service-card glass-panel fade-in">
+                        <div class="service-icon"><i class="fas fa-object-group"></i></div>
+                        <h3>UI/UX Implementation</h3>
+                        <p>Translating design mockups into pixel-perfect, responsive, and interactive user interfaces that provide exceptional user experiences.</p>
+                    </div>
+                    
+                    <div class="service-card glass-panel fade-in">
+                        <div class="service-icon"><i class="fas fa-server"></i></div>
+                        <h3>Backend Integration</h3>
+                        <p>Seamlessly integrating mobile apps with RESTful APIs, Firebase services (Auth, Firestore, Realtime DB), and local storage solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="section-title text-center fade-in">
+                    <h2>Get In <span>Touch</span></h2>
+                    <p>Ready to start a project? Send me a message.</p>
+                </div>
+                
+                <div class="contact-container glass-panel fade-in">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out for collaborations or just a friendly hello.</p>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+971 545706295</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>mohdsafu26@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Fujairah, UAE</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-logo">Safuvan<span>.</span></div>
+            <p>&copy; 2026 Mohamed Safuvan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
